@@ -1,0 +1,33 @@
+.messageref{
+    /* background-image: url('http://cdn.cnn.com/cnnnext/dam/assets/160329160802-coffee8.jpg'); */
+    background-color: aqua;
+  }
+  .link{
+    margin-top: 30px;
+    margin-left: 35%;
+    padding-bottom: 10px;
+  }
+  .link-signin{
+    margin-bottom: 20px;
+  }
+  .MuiGrid-root.row.css-vj1n65-MuiGrid-root {
+    margin-top: 10%;
+    margin-right: 10%;
+  }
+  .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-6.service.css-1osj8n2-MuiGrid-root {
+    padding-left: 20%;
+    margin-top: 5%;
+  }
+  .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-4.service.css-gj1fbr-MuiGrid-root {
+    margin-top: 5%;
+    padding-left: 20px;
+  }
+  .background{
+     padding-bottom: 20px;
+     margin-top: 10%;
+     background-color: rgba(255, 251, 251, 0.76);
+  }
+  .MuiTypography-root.MuiTypography-inherit.MuiLink-root.MuiLink-underlineAlways.css-k900k8-MuiTypography-root-MuiLink-root {
+    margin-right: 30%;
+  padding-left: 20%;
+  }

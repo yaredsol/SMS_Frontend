@@ -1,0 +1,84 @@
+import { EMPLOYEE_ACTION_TYPES } from '../actiontypes'
+
+export interface EMPLOYEE_STATE {
+  loading?: boolean
+  employeestate: EMPLOYEE[]
+  employeetrashstate: EMPLOYEE[]
+  employeenamestate: EMPLOYEE[]
+}
+
+export interface EMPLOYEE {
+  id: number
+  firstName: string
+  middleName: string
+  lastName: string
+  nationality: number
+  dateofBirth: any
+  sex: string
+  maritalStatus: number
+  departmentId: number
+  joinedDate: any
+  address: string
+  city: string
+  mobilePhone: number
+  email: string
+  employeeNationalIdentification: any
+}
+
+interface CREATE_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.CREATE_EMPLOYEE
+  payload: EMPLOYEE_STATE[]
+}
+
+interface UPDATE_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.UPDATE_EMPLOYEE
+  payload: EMPLOYEE_STATE[]
+}
+
+interface DELETE_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.DELETE_EMPLOYEE
+  payload?: EMPLOYEE_STATE[]
+}
+
+interface FETCH_ALL_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.FETCH_ALL_EMPLOYEE
+  payload: EMPLOYEE_STATE[]
+}
+interface FETCH_TRASH_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.FETCH_TRASH_EMPLOYEES
+  payload: EMPLOYEE_STATE[]
+}
+interface FETCH_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.FETCH_EMPLOYEE
+  payload: EMPLOYEE_STATE[]
+}
+
+interface MULTIHARD_DELETE_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.MULTIHARD_DELETE_EMPLOYEE
+  payload?: EMPLOYEE_STATE[]
+}
+
+interface MULTISOFT_DELETE_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.MULTISOFT_DELETE_EMPLOYEE
+  payload?: EMPLOYEE_STATE[]
+}
+interface MULTI_RECOVER_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.MULTI_RECOVER_EMPLOYEE
+  payload?: EMPLOYEE_STATE[]
+}
+interface SINGLE_RECOVER_EMPLOYEE_ACTION {
+  type: EMPLOYEE_ACTION_TYPES.SINGLE_RECOVER_EMPLOYEE
+  payload?: EMPLOYEE_STATE[]
+}
+
+export type ACTION_EMPLOYEE =
+  | CREATE_EMPLOYEE_ACTION
+  | UPDATE_EMPLOYEE_ACTION
+  | DELETE_EMPLOYEE_ACTION
+  | FETCH_ALL_EMPLOYEE_ACTION
+  | MULTIHARD_DELETE_EMPLOYEE_ACTION
+  | MULTISOFT_DELETE_EMPLOYEE_ACTION
+  | MULTI_RECOVER_EMPLOYEE_ACTION
+  | SINGLE_RECOVER_EMPLOYEE_ACTION
+  | FETCH_EMPLOYEE_ACTION
+  | FETCH_TRASH_EMPLOYEE_ACTION

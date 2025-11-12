@@ -1,0 +1,2092 @@
+:root {
+  --sideFontSize: 12px;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+
+.theme-options {
+  width: auto;
+  position: fixed;
+  z-index: 1;
+  right: 0;
+  overflow-x: hidden;
+  margin-top: 306px;
+  background-color: #f4f4f4;
+}
+.theme-options div {
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  margin: 2px 10px;
+  border: 1px solid #fff;
+  display: inline-block;
+  opacity: 0.5;
+}
+.theme-options div.active {
+  opacity: 1;
+}
+.theme-options #theme-green {
+  background-color: #0283c7;
+  display: block;
+  margin-top: 5px;
+}
+
+.app.theme-green {
+  /*text field css */
+  /*text field css */
+  /* Logo Section */
+  /* Company Name */
+  /* Form Number */
+  /* GRN Title */
+  /* Amharic Title */
+  /* Add a thumb */
+  /* Add a thumb */
+}
+.app.theme-green .topholder {
+  width: 100%;
+  min-height: 80px !important;
+  display: flex;
+  padding: 0px;
+  background-color: #fff !important;
+  border-radius: 4px;
+  box-shadow:
+    0px 7px 8px -4px RGB(0 0 0/20%),
+    0px 13px 19px 2px RGB(0 0 0/14%),
+    0px 5px 24px 4px RGB(0 0 0/12%) !important;
+}
+.app.theme-green .toplogoholder {
+  width: 30%;
+}
+.app.theme-green .bongalogofpas {
+  margin: 0 auto;
+  width: 24% !important;
+  height: auto !important;
+}
+.app.theme-green .forgpascontainerresetcon {
+  width: 40% !important;
+  margin: 0 auto;
+  margin-top: 10%;
+  padding: 10px !important;
+}
+.app.theme-green
+  .forgpascontainerresetcon
+  .MuiTypography-root.MuiTypography-h5.MuiTypography-gutterBottom {
+  text-align: center;
+}
+.app.theme-green .forgpascontainermainforg {
+  width: 40% !important;
+  margin: 0 auto;
+  margin-top: 10%;
+  padding: 10px !important;
+}
+.app.theme-green
+  .forgpascontainermainforg
+  .MuiTypography-root.MuiTypography-h5.MuiTypography-gutterBottom {
+  text-align: center;
+}
+.app.theme-green .forgpascontainer {
+  width: 40% !important;
+  margin: 0 auto;
+  margin-top: 10%;
+  padding: 20px !important;
+}
+.app.theme-green .forgpascontainer .cofirmemailbody {
+  padding: 50px;
+}
+.app.theme-green .menuholder ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #fff;
+  float: right;
+}
+.app.theme-green .menuholder li {
+  float: left;
+}
+.app.theme-green .menuholder li a,
+.app.theme-green .dropbtn {
+  display: inline-block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.app.theme-green .menuholder li a:hover,
+.app.theme-green .dropdown:hover .dropbtn {
+  background-color: #ae1f1d;
+  color: #fff;
+}
+.app.theme-green .menuholder li.dropdown {
+  display: inline-block;
+}
+.app.theme-green .menuholder .dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+.app.theme-green .menuholder .dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+.app.theme-green .menuholder .dropdown-content a:hover {
+  background-color: #0283c7;
+}
+.app.theme-green .menuholder .dropdown:hover .dropdown-content {
+  display: block;
+  z-index: 9999;
+  position: fixed;
+}
+.app.theme-green .menuholder {
+  width: 70%;
+}
+.app.theme-green .toplogoholder {
+  width: 30%;
+}
+.app.theme-green .menuholder ul {
+  margin-top: 20px !important;
+  margin-right: 30px !important;
+}
+.app.theme-green .menuholder.freeservlink {
+  font-size: 14px;
+  margin-top: 10px;
+}
+.app.theme-green .freeserv a {
+  font-size: 14px;
+}
+.app.theme-green .bodyholder {
+  margin: 0px;
+}
+.app.theme-green .slideholder {
+  margin-top: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  max-height: 400px !important;
+  position: relative;
+}
+.app.theme-green .slideholder img {
+  height: 300px !important;
+}
+.app.theme-green .caption {
+  position: absolute;
+  width: 288px;
+  height: 143px;
+  top: 40%;
+  left: 31px;
+  color: #ffffff;
+  background: #0283c7;
+  text-align: center;
+  font-weight: bold;
+  opacity: 0.7;
+  padding: 10px;
+}
+.app.theme-green .caption .MuiTypography-root.MuiTypography-h6 {
+  margin: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.6;
+  letter-spacing: 0.0075em;
+  margin-bottom: 0.35em;
+}
+.app.theme-green .caption p.MuiTypography-body1 {
+  text-align: justify;
+  font-size: 10px;
+}
+.app.theme-green .aboutpagehome {
+  padding-right: 50px;
+  padding-left: 50px;
+  margin-top: 39px;
+}
+.app.theme-green .aboutpagehome .row {
+  display: flow-root !important;
+}
+.app.theme-green .aboutHodler {
+  width: 40%;
+  display: flex;
+  background-color: #fff !important;
+  margin: 0px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  float: left;
+}
+.app.theme-green .imghod .coffieimg {
+  width: 82% !important;
+}
+.app.theme-green .abtbong {
+  width: 75%;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 10px;
+}
+.app.theme-green .abtbong p.MuiTypography-body1 {
+  text-align: justify;
+  font-size: 10px;
+}
+.app.theme-green .abtbong .MuiTypography-root.MuiTypography-h6 {
+  margin: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0.0075em;
+  margin-bottom: 0.35em;
+}
+.app.theme-green .aboutHodlerv {
+  width: 46%;
+  display: flex;
+  background-color: #fff !important;
+  margin: 10px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  float: right;
+}
+.app.theme-green .freeserv {
+  background: rgba(46, 125, 50, 0.19);
+  border-radius: 0px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(46, 125, 50, 0.3);
+  padding-left: 10px;
+  padding-right: 10px;
+  display: flex;
+  margin: 15px;
+}
+.app.theme-green .freservic {
+  margin: 8px;
+  font-size: 30px;
+  color: #a71329;
+}
+.app.theme-green .announcementhodlder {
+  margin-right: 50px !important;
+  margin-left: 50px !important;
+  margin-top: 50px;
+}
+.app.theme-green .announcmenttitel {
+  text-align: center;
+  width: 100%;
+  font-size: 16px;
+}
+.app.theme-green .newannouncmentholder {
+  width: 30% !important;
+  background-color: #fff;
+  padding: 5px;
+  float: left;
+  margin: 20px;
+}
+.app.theme-green .announce {
+  width: 100% !important;
+  max-height: 180px;
+}
+.app.theme-green .newannouncmentholder .descriptionholder {
+  padding: 9px;
+}
+.app.theme-green .newannouncmentholder .desctithold {
+  padding-top: 10px;
+  padding-bottom: 5px;
+  font-size: 15px !important;
+  font-weight: 600;
+}
+.app.theme-green .newannouncmentholder .announceDescription {
+  font-size: 12px;
+}
+.app.theme-green .footerholder {
+  background-color: #0283c7;
+  min-height: 300px;
+  margin-top: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-top: 29px;
+  color: #fff !important;
+}
+.app.theme-green .col-sm-4.quicklinsk a {
+  color: #fff !important;
+  text-decoration: underline;
+}
+.app.theme-green .col-sm-4.contactus {
+  text-align: right;
+}
+.app.theme-green .col-sm-4.contactus a {
+  color: #fff !important;
+  text-decoration: underline;
+  text-align: right;
+}
+.app.theme-green .copyrightholder {
+  background-color: #ae1f1d;
+  min-height: 50px;
+  color: #fff !important;
+}
+.app.theme-green .copyrightholder p {
+  text-align: center;
+  padding: 10px;
+}
+.app.theme-green .containerfrontform {
+  background-color: #f4f4f4 !important;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  box-shadow:
+    0px 5px 5px -3px rgba(0, 0, 0, 0.2),
+    0px 8px 10px 1px rgba(0, 0, 0, 0.14),
+    0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+}
+.app.theme-green .containerfrontform .ant-card-bordered {
+  background-color: #f4f4f4 !important;
+}
+.app.theme-green .ant-card-head-title {
+  display: inline-block;
+  flex: 1 1;
+  padding: 16px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.app.theme-green .ant-card-head-wrapper {
+  display: flex;
+  align-items: center;
+}
+.app.theme-green .ant-card-body {
+  padding: 24px;
+}
+.app.theme-green .gridleftfront {
+  padding: 15px;
+}
+.app.theme-green .frontpageholder .MuiOutlinedInput-notchedOutline,
+.app.theme-green ::before,
+.app.theme-green ::after {
+  --tw-ring-color: #0283c7 !important;
+}
+.app.theme-green
+  .frontpageholder
+  .MuiInputBase-root-MuiOutlinedInput-root::before,
+.app.theme-green ::after {
+  --tw-ring-color: #0283c7 !important;
+}
+.app.theme-green .frontpageholder .MuiOutlinedInput-notchedOutline,
+.app.theme-green ::before,
+.app.theme-green ::after {
+  --tw-ring-color: #0283c7 !important;
+}
+.app.theme-green
+  .frontpageholder
+  .MuiInputBase-root-MuiOutlinedInput-root::before,
+.app.theme-green ::after {
+  --tw-ring-color: #0283c7 !important;
+}
+.app.theme-green
+  .frontpageholder
+  .MuiOutlinedInput-root:hover
+  .MuiOutlinedInput-notchedOutline {
+  border-color: #0283c7 !important;
+}
+.app.theme-green .frontpageholder .MuiOutlinedInput-notchedOutline {
+  border-color: #0283c7;
+}
+.app.theme-green
+  .frontpageholder
+  .MuiInputBase-root-MuiOutlinedInput-root::before,
+.app.theme-green ::after {
+  --tw-ring-color: #0283c7 !important;
+}
+.app.theme-green .frontpageholder .Mui-focused fieldset {
+  border-color: #0283c7 !important;
+}
+.app.theme-green .frontpageholder .MuiInputLabel-root.Mui-focused {
+  color: #0283c7 !important;
+}
+.app.theme-green .frontlabeldicorate {
+  color: #000 !important;
+  margin-top: 20px;
+}
+.app.theme-green .frontpageholder .MuiTextField-root {
+  width: 45% !important;
+}
+.app.theme-green .frontpageholder .Radiobutton {
+  width: 48% !important;
+  display: inline-block;
+  padding-left: 5px;
+}
+.app.theme-green .frontpageholder .uploadfile {
+  width: 48% !important;
+  display: inline-block;
+  padding-left: 10px !important;
+}
+.app.theme-green .frontpageholder .selectbox {
+  width: 45% !important;
+  margin-right: 16px !important;
+  padding: 0px !important;
+}
+.app.theme-green .selectbox .MuiTextField-root {
+  width: 100% !important;
+}
+.app.theme-green .frontpagebutton {
+  position: relative;
+  float: right;
+}
+.app.theme-green .frontpageholder button:not(:disabled),
+.app.theme-green [type='button']:not(:disabled),
+.app.theme-green [type='reset']:not(:disabled),
+.app.theme-green [type='submit']:not(:disabled) {
+  cursor: pointer;
+  margin: 10px !important;
+}
+.app.theme-green .containerfrontformcall {
+  background-color: #f4f4f4 !important;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  box-shadow:
+    0px 5px 5px -3px rgba(0, 0, 0, 0.2),
+    0px 8px 10px 1px rgba(0, 0, 0, 0.14),
+    0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+}
+.app.theme-green .detailrowforcall {
+  display: grid;
+  width: 100% !important;
+}
+.app.theme-green .pull-right.viewbut button:not(:disabled),
+.app.theme-green [type='button']:not(:disabled),
+.app.theme-green [type='reset']:not(:disabled),
+.app.theme-green [type='submit']:not(:disabled) {
+  margin: 10px !important;
+}
+.app.theme-green .detailrow {
+  padding: 10px;
+  font-weight: 600;
+  color: #0283c7;
+  background-color: #f4f4f4;
+}
+.app.theme-green .detailrowforcall .responseholder {
+  padding: 10px;
+  color: #fff;
+  background-color: #0283c7;
+}
+.app.theme-green .detailrowforcall .responseholder h2 {
+  color: #fff !important;
+}
+.app.theme-green .detailrowforcall .responseholder h6 {
+  color: #fff !important;
+}
+.app.theme-green .detailrowforcall .infoholder {
+  width: 100%;
+  background-color: #f4f4f4 !important;
+  padding: 15px;
+  float: left;
+}
+.app.theme-green .gridleftfront {
+  padding: 15px;
+}
+.app.theme-green .statusbutholder {
+  display: contents;
+}
+.app.theme-green .dateholder {
+  width: 48% !important;
+  display: inline-block;
+}
+.app.theme-green .dateholder .MuiTextField-root {
+  width: 90% !important;
+}
+.app.theme-green .researchcontainer {
+  margin-right: 100px;
+  margin-left: 100px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  background-color: #fff !important;
+  box-shadow:
+    0px 5px 5px -3px rgba(0, 0, 0, 0.2),
+    0px 8px 10px 1px rgba(0, 0, 0, 0.14),
+    0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+}
+.app.theme-green .frontforms {
+  background-color: #f9f9f9 !important;
+}
+.app.theme-green .researchcontainer .ant-card-head {
+  background-color: #0283c7;
+  color: #fff !important;
+}
+.app.theme-green .researchcontainer .ant-card.ant-card-bordered.browser {
+  margin-bottom: 20px;
+}
+.app.theme-green h1.browseholder {
+  padding: 10px;
+  background-color: #f4f4f4;
+  color: #0283c7 !important;
+  font-weight: 600;
+}
+.app.theme-green .radiofilter {
+  padding: 10px;
+}
+.app.theme-green .researchcontainer .search {
+  margin-bottom: 20px;
+}
+.app.theme-green .resultholder {
+  background-color: #f4f4f4;
+  padding: 10px;
+}
+.app.theme-green .resultholder h1.research-title {
+  padding: 10px;
+  text-decoration: underline;
+  font-weight: 600;
+  font-size: 18px;
+  color: #0283c7;
+}
+.app.theme-green .resultholder h1.x-header {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.app.theme-green .repodetailcontainer h1.research-titledetail {
+  font-size: 18px;
+  font-weight: 600;
+}
+.app.theme-green .repodetailcontainer h1.authordetail {
+  padding-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.app.theme-green .repodetailcontainer h1.submissiondatedetail {
+  padding-bottom: 5px;
+  width: 50%;
+}
+.app.theme-green .repodetailcontainer h1.absetractholder {
+  padding-bottom: 9px;
+}
+.app.theme-green .repodetailcontainer .documentholder {
+  width: 100% !important;
+}
+.app.theme-green .repodetailcontainer .dcholder {
+  width: 50% !important;
+  background-color: #f4f4f4;
+  padding: 10px;
+  float: left;
+}
+.app.theme-green .repodetailcontainer .videoholder {
+  float: left;
+  background-color: #f4f4f4;
+  width: 50%;
+  padding: 10px;
+}
+.app.theme-green .documentholder .MuiSvgIcon-root {
+  font-size: 44px;
+  color: #0283c7;
+}
+.app.theme-green .dcholder h1 {
+  padding: 5px;
+  font-weight: 600;
+  color: #0283c7;
+}
+.app.theme-green .repodetailcontainer .videoholder {
+  float: left;
+  background-color: #f4f4f4;
+  width: 50%;
+  padding: 10px;
+}
+.app.theme-green .messageref {
+  background-color: #fff !important;
+  margin: 0 auto;
+  box-shadow:
+    #bdb4b4 0px 0px 6px,
+    #bdb4b4 0px 0px 6px;
+  width: 60%;
+  margin-top: 100px !important;
+}
+.app.theme-green .notifyorder {
+  display: flex;
+}
+.app.theme-green .unauthlogo {
+  width: 100% !important;
+  height: auto !important;
+  background-color: #fff !important;
+  padding-top: 65px;
+}
+.app.theme-green .row {
+  margin-right: 0px !important;
+  margin-left: 0px !important;
+}
+.app.theme-green .unauthlogo img {
+  width: 50%;
+  height: auto;
+  text-align: center;
+  -o-object-fit: cover;
+  object-fit: cover;
+  color: transparent;
+}
+.app.theme-green .notifyorder {
+  display: flex;
+}
+.app.theme-green div#message {
+  font-size: 40px;
+  padding-top: 29px;
+  color: #ce2427;
+  font-weight: 700;
+}
+.app.theme-green h3#titlemessage {
+  font-size: 22px;
+  color: #cd2327;
+  font-weight: 600;
+  padding-bottom: 10px;
+}
+.app.theme-green h6#subtitlemessage {
+  text-transform: capitalize;
+  font-size: 17px;
+}
+.app.theme-green h6#txtmessage {
+  font-size: 15px;
+  text-transform: capitalize;
+}
+.app.theme-green .errorpagebut {
+  margin: 11px;
+}
+.app.theme-green body {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+.app.theme-green div#root {
+  overflow-x: hidden;
+  height: 100vh;
+}
+.app.theme-green .logincontainer .loginpaper {
+  width: 80% !important;
+  display: inline-flex;
+}
+.app.theme-green .logincontainer .service {
+  max-width: 45% !important;
+  padding: 18px;
+  background-color: #0283c7;
+  float: left;
+  min-height: 447px;
+}
+.app.theme-green .logincontainer .signup {
+  max-width: 55% !important;
+  padding: 18px;
+  float: right;
+  min-height: 425px;
+}
+.app.theme-green .logincontainer .avatorholder {
+  width: 100% !important;
+}
+.app.theme-green .logincontainer {
+  width: 48% !important;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  margin-top: 8%;
+  margin-bottom: 48px;
+  box-shadow:
+    0px 5px 5px -3px rgba(0, 0, 0, 0.2),
+    0px 8px 10px 1px rgba(0, 0, 0, 0.14),
+    0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+}
+.app.theme-green .logincontainer .paperservice {
+  margin-top: 10px !important;
+  background: rgba(46, 46, 46, 0.2) !important;
+  border-radius: 1px !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1) !important;
+  backdrop-filter: blur(0.8px) !important;
+  -webkit-backdrop-filter: blur(0.8px) !important;
+  border: 1px solid rgba(223, 223, 223, 0.26) !important;
+  padding: 5px !important;
+  color: #fff !important;
+  min-height: 112px !important;
+  margin-top: 19px !important;
+}
+.app.theme-green .logincontainer .paperservice .MuiTypography-h5 {
+  font-size: 12px !important;
+}
+.app.theme-green .logincontainer .paperservice h6 {
+  font-size: 14px !important;
+  text-align: justify;
+}
+.app.theme-green .logincontainer .paperservice h6 {
+  color: #fff;
+}
+.app.theme-green .logincontainer .bongalogo {
+  margin: 0 auto;
+  width: 50%;
+  height: 78px;
+}
+.app.theme-green .logincontainer .bongalogo img {
+  width: 50% !important;
+}
+.app.theme-green .logincontainer .txtlogin .MuiTypography-h5 {
+  font-size: 12px !important;
+  padding-top: 10px !important;
+  text-align: center;
+  font-weight: 700;
+}
+.app.theme-green .logincontainer button#forgetpasswordlink {
+  width: 100% !important;
+  text-align: right;
+  padding-right: 10px;
+  padding-top: 0px;
+  color: #ff0000;
+  font-weight: 600;
+  margin: 5px;
+  font-size: 10px !important;
+}
+.app.theme-green .logincontainer .font-medium {
+  font-size: 10px;
+}
+.app.theme-green .logincontainer .backHome {
+  font-size: 10px;
+}
+.app.theme-green .logincontainer .textbutton1 {
+  background-color: #0283c7;
+  color: #fff !important;
+  text-align: center;
+  padding: 0px;
+  font-size: 12px !important;
+}
+.app.theme-green
+  .logincontainer
+  .textbutton1
+  .css-1daramq-MuiTypography-root-MuiLink-root {
+  color: #fff !important;
+}
+.app.theme-green .logincontainer .buttonholder {
+  width: 100%;
+  position: relative;
+  display: flex;
+  margin-top: -12px;
+}
+.app.theme-green .logincontainer button.loginbut {
+  background-color: #0283c7 !important;
+  margin-top: 10px;
+  float: right;
+}
+.app.theme-green .logincontainer .loginbut {
+  color: #fff !important;
+  font-size: 12px !important;
+}
+.app.theme-green .logincontainer .below .MuiTextField-root {
+  width: 100% !important;
+}
+.app.theme-green .logincontainer .below {
+  margin-top: 22px;
+}
+.app.theme-green .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #0283c7 !important;
+}
+.app.theme-green .ant-notification.ant-notification-topRight {
+  z-index: 9999 !important;
+}
+.app.theme-green .MuiOutlinedInput-notchedOutline {
+  border-color: #0283c7;
+}
+.app.theme-green .MuiInputBase-root-MuiOutlinedInput-root::before,
+.app.theme-green ::after {
+  --tw-ring-color: $textboxcolor !important;
+}
+.app.theme-green .Mui-focused fieldset {
+  border-color: #0283c7 !important;
+}
+.app.theme-green .MuiInputLabel-root.Mui-focused {
+  color: #0283c7 !important;
+}
+.app.theme-green .logincontainer p {
+  font-size: 12px !important;
+  margin-top: 12px;
+  text-align: left;
+}
+.app.theme-green .grn-container {
+  width: 100%;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  border: 1px solid #000000;
+}
+.app.theme-green .grn-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.app.theme-green .grn-table td {
+  border: 1px solid black;
+  text-align: center;
+  vertical-align: middle;
+}
+.app.theme-green .bottom-table {
+  width: 40%;
+  margin-left: 33rem;
+  border-collapse: collapse;
+}
+.app.theme-green .bottom-table td {
+  border: 1px solid black;
+  text-align: right;
+  vertical-align: middle;
+}
+.app.theme-green .logo-section {
+  width: 20%;
+  height: 20%;
+  background-color: #e5f4fb;
+}
+.app.theme-green .logo-image {
+  width: 70px;
+  /* Adjust size to fit */
+  height: auto;
+}
+.app.theme-green .company-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+.app.theme-green .form-no {
+  text-align: right;
+  font-size: 12px;
+}
+.app.theme-green .grn-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+.app.theme-green .amharic-title {
+  font-size: 16px;
+  font-weight: bold;
+  font-family: 'Noto Serif Ethiopic', Arial, sans-serif;
+  /* Ensure Amharic font support */
+}
+@media only screen and (max-width: 768px) {
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-sm-6.MuiGrid-grid-md-4.MuiGrid-grid-lg-3 {
+    max-width: 100% !important;
+  }
+  .app.theme-green .MuiGrid-item {
+    padding-left: 0px !important;
+  }
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-6.chartholder.css-1osj8n2-MuiGrid-root {
+    min-width: 100%;
+    overflow-x: scroll;
+  }
+  .app.theme-green .ant-popover.ant-popover-placement-bottom {
+    width: 80% !important;
+  }
+  .app.theme-green .topholder {
+    display: inline-block;
+  }
+  .app.theme-green .toplogoholder {
+    width: 100%;
+  }
+  .app.theme-green .slideholder img {
+    height: 300px !important;
+  }
+  .app.theme-green .slideholder {
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    max-height: 560px !important;
+    position: relative;
+  }
+  .app.theme-green .caption {
+    position: absolute;
+    width: 264px;
+    height: auto;
+    top: 56%;
+    left: 18px;
+    color: #ffffff;
+    background: #0283c7;
+    text-align: center;
+    font-weight: bold;
+    opacity: 0.7;
+    padding: 10px;
+  }
+  .app.theme-green .aboutpagehome {
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-top: 39px;
+  }
+  .app.theme-green .newannouncmentholder {
+    width: 100% !important;
+    background-color: #fff;
+    padding: 5px;
+    float: left;
+    margin: 20px;
+  }
+  .app.theme-green .forgpascontainerresetcon {
+    width: 100% !important;
+    margin: 0 auto;
+    margin-top: 40%;
+    padding: 10px !important;
+  }
+  .app.theme-green .forgpascontainer {
+    width: 100% !important;
+    margin: 0 auto;
+    margin-top: 30%;
+    padding: 20px !important;
+  }
+  .app.theme-green .forgpascontainermain {
+    width: 100% !important;
+    margin: 0 auto;
+    margin-top: 100px;
+    background-color: #f4f4f4 !important;
+  }
+  .app.theme-green label.forgetlabel {
+    text-align: center;
+    margin-left: 24px;
+  }
+  .app.theme-green .form-group {
+    margin-left: 30px;
+  }
+  .app.theme-green .iconbutton {
+    margin-left: 14%;
+    width: 94%;
+  }
+  .app.theme-green .forgpascontainermainforg {
+    width: 100% !important;
+    margin: 0 auto;
+    margin-top: 40%;
+    padding: 10px !important;
+  }
+  .app.theme-green .aboutHodler {
+    width: 100% !important;
+    display: flex;
+    background-color: #fff !important;
+    margin: 0px;
+    box-shadow:
+      rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+      rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    float: left;
+  }
+  .app.theme-green .aboutHodler .imghod {
+    width: 22% !important;
+    display: none;
+    margin: 6px;
+    box-shadow:
+      rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+      rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  }
+  .app.theme-green .aboutHodler .abtbong {
+    width: 95% !important;
+    background-color: #fff !important;
+    margin: 6px;
+    float: left;
+  }
+  .app.theme-green .aboutHodlerv {
+    width: 100% !important;
+    height: 100%;
+    display: flex;
+    background-color: #fff !important;
+    box-shadow:
+      rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+      rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    float: right;
+    margin-top: 20px;
+  }
+  .app.theme-green .appcontainer {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    overflow-x: scroll;
+  }
+  .app.theme-green .viewholder {
+    display: inline-block !important;
+  }
+  .app.theme-green .budgetutlized {
+    width: 100% !important;
+  }
+  .app.theme-green .resarchprogress {
+    width: 100% !important;
+  }
+  .app.theme-green .researchstatus {
+    width: 100% !important;
+  }
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-4.css-gj1fbr-MuiGrid-root {
+    max-width: 100% !important;
+    flex-basis: 100% !important;
+  }
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-8.css-vok43g-MuiGrid-root {
+    max-width: 100% !important;
+    flex-basis: 100% !important;
+  }
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-3.css-1equabv-MuiGrid-root {
+    max-width: 100% !important;
+    flex-basis: 100% !important;
+  }
+  .app.theme-green
+    .appcontainer.MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-sm-12 {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  .app.theme-green .toplogoholder {
+    width: 100%;
+  }
+  .app.theme-green .frontpageholder .slideholder {
+    margin-top: 20px !important;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    max-height: 400px !important;
+  }
+  .app.theme-green .frontpageholder .selectbox {
+    width: 100% !important;
+    margin-right: 16px !important;
+    padding: 0px !important;
+  }
+  .app.theme-green .frontpageholder .gridrightfront {
+    padding: 15px;
+  }
+  .app.theme-green .frontpageholder .MuiTextField-root {
+    width: 100% !important;
+  }
+  .app.theme-green .frontpageholder .containerfrontformcall {
+    background-color: #f4f4f4 !important;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-shadow:
+      0px 5px 5px -3px rgba(0, 0, 0, 0.2),
+      0px 8px 10px 1px rgba(0, 0, 0, 0.14),
+      0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+  }
+  .app.theme-green .frontpageholder .selectbox {
+    width: 100% !important;
+    margin-right: 16px !important;
+    padding: 0px !important;
+  }
+  .app.theme-green .frontpageholder .containerfrontform {
+    background-color: #f4f4f4 !important;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+  .app.theme-green .frontpageholder .MuiGrid-root {
+    max-width: 100% !important;
+    flex-basis: 100% !important;
+  }
+  .app.theme-green .frontpageholder .aboutpagehome {
+    padding-right: 0px !important;
+    padding-left: 0px !important;
+  }
+  .app.theme-green .frontpageholder .MuiTextField-root {
+    width: 100% !important;
+  }
+  .app.theme-green .frontpageholder .aboutHodler {
+    width: 100% !important;
+    display: flex;
+    background-color: #fff !important;
+    margin: 0px;
+    box-shadow:
+      rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+      rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    float: left;
+  }
+  .app.theme-green .frontpageholder .aboutHodlerv {
+    width: 100% !important;
+    display: flex;
+    background-color: #fff !important;
+    margin: 0px;
+    box-shadow:
+      rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+      rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    float: right;
+  }
+  .app.theme-green .frontpageholder .announcementhodlder {
+    margin-right: 0px !important;
+    margin-left: 0px !important;
+    margin-top: 10px;
+  }
+  .app.theme-green .menuholder {
+    width: 100%;
+    margin-bottom: 20px !important;
+    display: grid;
+  }
+  .app.theme-green .frontpageholder .MuiTextField-root {
+    width: 100% !important;
+  }
+  .app.theme-green .frontpageholder .aboutHodler {
+    display: grid;
+  }
+  .app.theme-green .frontpageholder .abtbong {
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+  }
+  .app.theme-green .frontpageholder .aboutHodlerv {
+    display: grid;
+  }
+  .app.theme-green .frontpageholder .uploadfile {
+    width: 100% !important;
+    display: inline-block;
+    padding-left: 10px !important;
+  }
+  .app.theme-green .frontpageholder .ant-card-body {
+    padding: 5px;
+  }
+  .app.theme-green .frontpageholder .newannouncmentholder {
+    width: 100% !important;
+    background-color: #fff;
+    padding: 5px !important;
+    float: left !important;
+    margin: 20px !important;
+  }
+  .app.theme-green .frontpageholder .col-sm-4.contactus {
+    text-align: left !important;
+  }
+  .app.theme-green .frontpageholder .researchcontainer {
+    margin-right: 0px !important;
+    margin-left: 0px !important;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: #fff !important;
+    box-shadow:
+      0px 5px 5px -3px rgba(0, 0, 0, 0.2),
+      0px 8px 10px 1px rgba(0, 0, 0, 0.14),
+      0px 3px 14px 2px rgba(0, 0, 0, 0.12);
+  }
+  .app.theme-green .frontpageholder header .pull-right {
+    width: 100% !important;
+  }
+  .app.theme-green .frontpageholder .insidefrontcontainer {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+  }
+  .app.theme-green .frontpageholder .footerholder {
+    background-color: #0283c7;
+    min-height: 300px;
+    margin-top: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 29px;
+    color: #fff !important;
+    padding-bottom: 28px !important;
+  }
+  .app.theme-green .logincontainer {
+    width: 100% !important;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-top: 75px;
+    margin-bottom: 50px;
+  }
+  .app.theme-green .logincontainer .row {
+    display: block;
+  }
+  .app.theme-green .logincontainer .service {
+    max-width: 100% !important;
+    padding: 18px;
+    background-color: #0283c7;
+    float: left;
+    min-height: 447px;
+  }
+  .app.theme-green .logincontainer .signup {
+    max-width: 100% !important;
+    padding: 18px;
+    float: right;
+    min-height: 425px;
+  }
+  .app.theme-green .insidefrontcontainer {
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+    margin-top: 20px !important;
+    box-shadow:
+      0px 2px 4px -1px rgba(0, 0, 0, 0.2),
+      0px 4px 5px 0px rgba(0, 0, 0, 0.14),
+      0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+    margin-bottom: 45px !important;
+    display: inline-block;
+    width: auto !important;
+  }
+  .app.theme-green .tss-1low6pp-root .MuiTextField-root {
+    margin: 8px;
+    width: 100% !important;
+  }
+  .app.theme-green .selectbox {
+    width: 100% !important;
+    padding: 0px !important;
+    margin-right: 16px !important;
+  }
+}
+@media only screen and (min-width: 1920px) {
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-sm-6.MuiGrid-grid-md-4.MuiGrid-grid-lg-3 {
+    max-width: 20%;
+  }
+  .app.theme-green .logincontainer p {
+    font-size: 12px !important;
+    margin-top: 38px;
+    text-align: left;
+  }
+}
+@media (min-width: 900px) {
+  .app.theme-green
+    .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-sm-6.MuiGrid-grid-md-4.MuiGrid-grid-lg-3 {
+    max-width: 31%;
+    margin-left: 10px;
+  }
+}
+.app.theme-green .MuiPaper-root-MuiAppBar-root {
+  background-color: #0283c7;
+}
+.app.theme-green .errorNotify {
+  margin-top: 10px;
+  margin-left: 10px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+}
+.app.theme-green
+  span.MuiTypography-root.MuiTypography-body1.MuiListItemText-primary {
+  font-size: var(--sideFontSize) !important;
+}
+.app.theme-green .fontandicon h2 {
+  font-style: 20px;
+}
+.app.theme-green .iconbutton {
+  width: 93%;
+  margin-left: 2%;
+  text-align: center;
+}
+.app.theme-green .typography {
+  margin-bottom: 7%;
+}
+.app.theme-green
+  .MuiFormControl-root.MuiTextField-root.inputpassword.css-1u3bzj6-MuiFormControl-root-MuiTextField-root {
+  width: 75% !important;
+  margin-left: 14%;
+  margin-top: 2px;
+}
+.app.theme-green .form-group {
+  margin-bottom: 1rem;
+  width: 100%;
+}
+.app.theme-green .reset-form-group {
+  margin-bottom: 1rem;
+  width: 300%;
+}
+.app.theme-green p.MuiTypography-root.MuiTypography-body1 {
+  font-size: 12px;
+}
+.app.theme-green p.MuiTypography-root.MuiTypography-body2 {
+  font-size: 10px;
+}
+.app.theme-green .MuiCardActions-root > button {
+  font-style: 10px;
+}
+.app.theme-green
+  button.MuiButton-root.MuiButton-text.MuiButton-textsuccess.MuiButton-sizeSmall.MuiButton-textSizeSmall.MuiButtonBase-root.linkbutton.css-s9mbnf-MuiButtonBase-root-MuiButton-root {
+  font-size: 10px;
+}
+.app.theme-green
+  span.MuiBadge-anchorOriginTopRightRectangular.MuiBadge-overlapRectangular.MuiBadge-colorSecondary.MuiBadge-badge.MuiBadge-standard.MuiBadge-anchorOriginTopRight.css-14gy2rn-MuiBadge-badge {
+  font-size: 10px;
+}
+.app.theme-green .MuiTypography-h6 {
+  font-size: 12px;
+}
+.app.theme-green .breadcrump a {
+  font-size: 12px;
+}
+.app.theme-green .ant-card-head-title {
+  font-size: 14px;
+}
+.app.theme-green .ant-table-content {
+  font-size: 12px;
+}
+.app.theme-green .MuiOutlinedInput-input {
+  font-size: 12px;
+}
+.app.theme-green button.MuiButton-root.MuiButton-outlined,
+.app.theme-green button.MuiButton-root.MuiButton-contained {
+  font-size: 10px;
+}
+.app.theme-green .css-ahj2mt-MuiTypography-root {
+  margin: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+}
+.app.theme-green .css-1apqgb4-MuiInputBase-root-MuiOutlinedInput-root {
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.4375em;
+  letter-spacing: 0.00938em;
+  color: rgba(0, 0, 0, 0.87);
+  box-sizing: border-box;
+  position: relative;
+  cursor: text;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  border-radius: 4px;
+}
+.app.theme-green .ant-tabs-tab-btn {
+  font-size: 12px;
+}
+.app.theme-green .buttonholderform button {
+  font-size: 12px !important;
+}
+.app.theme-green .fontandicon svg {
+  font-size: 44px !important;
+  color: #0283c7 !important;
+  float: right;
+}
+.app.theme-green .ant-card-body .MuiAutocomplete-root label,
+.app.theme-green .ant-card-body .MuiFormControl-root label {
+  font-size: 12px;
+}
+.app.theme-green .MuiPaper-root {
+  box-shadow:
+    0px 5px 5px -3px rgba(0, 0, 0, 0.05),
+    0px 8px 10px 1px rgba(0, 0, 0, 0.05),
+    0px 3px 14px 2px rgba(0, 0, 0, 0.05);
+}
+.app.theme-green .css-acap47-MuiAlert-message {
+  padding: 8px 0;
+  font-size: 12px;
+}
+.app.theme-green .css-ki1hdl-MuiAlert-action {
+  display: flex;
+  align-items: flex-start;
+  padding: 0px 0 0 16px;
+  margin-left: auto;
+  margin-right: -8px;
+}
+.app.theme-green .css-1ytlwq5-MuiAlert-icon {
+  margin-right: 12px;
+  padding: 4px 0;
+  display: flex;
+  font-size: 22px;
+  opacity: 0.9;
+}
+.app.theme-green .MuiToolbar-root {
+  min-height: 48px !important;
+}
+.app.theme-green .appcontainer {
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+.app.theme-green main.MuiBox-root {
+  overflow-x: hidden;
+  height: auto !important;
+}
+.app.theme-green .MuiDrawer-paper {
+  color: #fff !important;
+}
+.app.theme-green .css-cvumne-MuiDrawer-docked .MuiDrawer-paper hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+  color: #fff;
+  background-color: #fff !important;
+}
+.app.theme-green .MuiDrawer-docked .MuiDrawer-paper .MuiListItemIcon-root {
+  min-width: 56px;
+  color: #fff !important;
+  flex-shrink: 0;
+  display: inline-flex;
+}
+.app.theme-green .MuiDrawer-root.MuiDrawer-docked {
+  width: auto !important;
+}
+.app.theme-green
+  button.MuiButtonBase-root.MuiIconButton-root.MuiIconButton-colorInherit.MuiIconButton-edgeStart.MuiIconButton-sizeMedium.css-dhvns5-MuiButtonBase-root-MuiIconButton-root {
+  color: #0283c7 !important;
+}
+.app.theme-green .MuiDrawer-docked .MuiDrawer-paper {
+  background-color: #0283c7 !important;
+}
+.app.theme-green .css-jr57cz-MuiToolbar-root {
+  padding-left: 8px;
+  padding-right: 8px;
+  background-color: #fff !important;
+  color: #000;
+}
+.app.theme-green .css-zow5z4-MuiGrid-root > .MuiGrid-item {
+  padding-left: 12px;
+  padding-right: -25px;
+}
+.app.theme-green .listProfile .css-1uwgr7b-MuiTypography-root {
+  margin: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  text-align: center;
+}
+.app.theme-green .css-cveggr-MuiListItemIcon-root {
+  min-width: 37px !important;
+}
+.app.theme-green regular.css-jr57cz-MuiToolbar-root img {
+  margin: 0 auto;
+}
+.app.theme-green .css-aq1gdx-MuiDrawer-docked .MuiDrawer-paper {
+  width: 54px !important;
+}
+.app.theme-green
+  .MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular.css-jr57cz-MuiToolbar-root
+  h1 {
+  text-align: center;
+}
+.app.theme-green main.childholder {
+  padding-top: 30px;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-bottom: 5px;
+}
+.app.theme-green .fontandicon h2 {
+  color: #000 !important;
+  font-weight: 600;
+}
+.app.theme-green
+  .fontandicon
+  svg.MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.css-i4bv87-MuiSvgIcon-root {
+  font-size: 60px;
+  float: right;
+}
+.app.theme-green
+  .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation1.MuiCard-root.css-1s75ff-MuiPaper-root-MuiCard-root
+  .css-9mgopn-MuiDivider-root {
+  margin: 0;
+  flex-shrink: 0;
+  border-width: 0;
+  border-style: solid;
+  border-color: #0283c7;
+  border-bottom-width: thin;
+}
+.app.theme-green .css-8laq2z-MuiPaper-root-MuiAppBar-root {
+  background-color: #fff !important;
+  color: #0283c7 !important;
+}
+.app.theme-green .css-fxbtpg {
+  background-color: #f5f5f5;
+  flex-grow: 1;
+  height: auto !important;
+  overflow: auto;
+}
+.app.theme-green .breadcrump {
+  padding-top: 6px;
+  margin-bottom: 5px;
+  margin-left: 0px !important;
+  width: 45em;
+  height: auto !important;
+  border-radius: 0px;
+  padding-bottom: 5px;
+  padding-left: 2px;
+}
+.app.theme-green .breadcrump path {
+  color: #0283c7;
+}
+.app.theme-green .breadcrump a {
+  color: #000 !important;
+}
+.app.theme-green .breadcrump svg {
+  margin-right: 3px;
+}
+.app.theme-green .appcontainer .row {
+  width: 100% !important;
+}
+.app.theme-green .pull-left.viewdesc {
+  padding-left: 20px;
+  padding-bottom: 0px;
+  padding-top: 20px;
+  width: 50% !important;
+  float: left;
+}
+.app.theme-green .pull-left.viewdesc .MuiTypography-h6 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0283c7;
+}
+.app.theme-green .pull-right.viewbut {
+  width: 50%;
+  float: left;
+  text-align: right;
+}
+.app.theme-green .pull-left.actionbut {
+  width: 50% !important;
+  margin-top: 10px;
+}
+.app.theme-green .pull-right.search {
+  width: 50% !important;
+}
+.app.theme-green .search {
+  width: 80%;
+}
+.app.theme-green .search-container {
+  padding-top: 10px;
+  width: 100%;
+  float: right;
+  display: inline-flex;
+}
+.app.theme-green .filter {
+  text-decoration: none;
+  background-color: #0283c7;
+  box-shadow:
+    0px 2px 4px -1px rgba(0, 0, 0, 0.2),
+    0px 4px 5px 0px rgba(0, 0, 0, 0.14),
+    0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+  width: 20%;
+  float: left;
+  padding: 5px;
+  color: #fff !important;
+  font-weight: 600;
+  border-radius: 3px;
+  text-align: center;
+  margin-left: 50px;
+}
+.app.theme-green .ant-table-wrapper {
+  margin-top: 20px;
+}
+.app.theme-green
+  .ant-dropdown.ant-dropdown-placement-bottomLeft.ant-dropdown-hidden
+  ::before {
+  background-color: #000;
+}
+.app.theme-green .filterby {
+  padding: 6px !important;
+  background-color: #0283c7 !important;
+  color: #fff !important;
+}
+.app.theme-green .viewholder {
+  display: block;
+}
+.app.theme-green .ag-theme-alpine.flex {
+  display: contents !important;
+}
+.app.theme-green .ant-spin-container button:not(:disabled),
+.app.theme-green [type='button']:not(:disabled),
+.app.theme-green [type='reset']:not(:disabled),
+.app.theme-green [type='submit']:not(:disabled) {
+  margin: 0px !important;
+}
+.app.theme-green button:not(:disabled),
+.app.theme-green [type='button']:not(:disabled),
+.app.theme-green [type='reset']:not(:disabled),
+.app.theme-green [type='submit']:not(:disabled) {
+  margin: 10px;
+}
+.app.theme-green
+  li.ant-pagination-next
+  button.ant-pagination-item-link
+  button:not(:disabled),
+.app.theme-green [type='button']:not(:disabled) {
+  margin: 0px !important;
+}
+.app.theme-green .insidefrontcontainer {
+  margin-left: 80px;
+  margin-right: 80px;
+  margin-top: 20px;
+  box-shadow:
+    0px 2px 4px -1px rgba(0, 0, 0, 0.2),
+    0px 4px 5px 0px rgba(0, 0, 0, 0.14),
+    0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+  margin-bottom: 45px !important;
+  display: inline-block;
+  width: 85%;
+}
+.app.theme-green .tss-1low6pp-root .MuiTextField-root {
+  margin: 8px;
+  width: 46%;
+}
+.app.theme-green .MuiAutocomplete-root {
+  width: 31% !important;
+  margin: 8px;
+  display: inline-block;
+}
+.app.theme-green .MuiFormControl-root {
+  width: 31% !important;
+}
+.app.theme-green .MuiAutocomplete-root .MuiTextField-root {
+  margin: 0px !important;
+  width: 100% !important;
+}
+.app.theme-green .selectbox {
+  width: 31% !important;
+  margin-right: 16px;
+  margin-left: 0px !important;
+  margin-top: 0px !important;
+  margin-bottom: 8px !important;
+}
+.app.theme-green .selectbox .MuiTextField-root {
+  width: 100% !important;
+}
+.app.theme-green .buttonholderform {
+  float: right;
+  padding: 10px;
+  width: 100% !important;
+  text-align: right;
+}
+.app.theme-green .buttonholderform button:not(:disabled),
+.app.theme-green [type='submit']:not(:disabled) {
+  margin: 10px !important;
+}
+.app.theme-green
+  .MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular
+  .MuiSvgIcon-root {
+  color: #0283c7 !important;
+}
+.app.theme-green .MuiGrid-root.cardhol {
+  display: flex;
+  margin-bottom: 40px;
+}
+.app.theme-green .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-3.cardho {
+  margin: 10px;
+  width: 30%;
+}
+.app.theme-green .MuiGrid-root.grphho {
+  display: flex;
+}
+.app.theme-green
+  .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.barchartPaper {
+  display: inline-table;
+  min-height: 360px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.app.theme-green
+  .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.piechartPaper {
+  display: inline-table;
+  min-height: 360px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.app.theme-green .graphholder h2 {
+  padding: 10px !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+}
+.app.theme-green .MuiBox-root {
+  height: 100vh !important;
+}
+.app.theme-green
+  .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.buttonholderform {
+  text-align: right;
+}
+.app.theme-green .roleholder {
+  margin: 20px !important;
+}
+.app.theme-green .departmentholder {
+  margin: 20px !important;
+}
+.app.theme-green .roledepat {
+  width: auto;
+  float: left;
+  padding: 3px;
+}
+.app.theme-green .roledepat .ant-tag-geekblue {
+  color: #fff !important;
+  background: #0283c7;
+  border-color: #0283c7;
+}
+.app.theme-green .MuiAvatar-root.MuiAvatar-circular.bongalogofpas {
+  width: 21% !important;
+}
+.app.theme-green
+  .typographyfront
+  .MuiTypography-root.MuiTypography-h5.MuiTypography-gutterBottom {
+  font-size: 20px !important;
+  text-align: center;
+  font-weight: 700;
+}
+.app.theme-green .registercontainer {
+  width: 40%;
+  margin: 0 auto;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  display: grid;
+}
+.app.theme-green .holderfront .MuiFormControl-root.MuiTextField-root {
+  width: 47% !important;
+}
+.app.theme-green .holderfront .radioholder {
+  padding: 10px;
+  width: 47% !important;
+  display: contents;
+}
+.app.theme-green
+  .holderfront
+  .radioholder
+  .MuiFormControl-root.css-1nrlq1o-MuiFormControl-root {
+  padding-left: 10px;
+}
+.app.theme-green .holderfront .checkboxholder {
+  width: 100%;
+  float: left;
+}
+.app.theme-green .holderfront .checkboxholder {
+  width: 47%;
+  float: right;
+}
+.app.theme-green .textfieldoutlined .MuiBox-root {
+  height: auto !important;
+}
+.app.theme-green
+  .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation13.forgpaspaper {
+  padding: 10px !important;
+}
+.app.theme-green .updateotpholder {
+  width: 50%;
+  padding: 50px;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.app.theme-green .updateotpholder .typography {
+  width: 100% !important;
+  text-align: center;
+}
+.app.theme-green
+  .updateotpholder
+  .MuiTypography-root.MuiTypography-h5.MuiTypography-gutterBottom.css-h93ljk-MuiTypography-root {
+  font-size: 19px;
+  font-weight: 600;
+}
+.app.theme-green
+  h1.MuiTypography-root.MuiTypography-h6.MuiTypography-noWrap.MuiTypography-root {
+  color: #000;
+  font-size: 14px;
+}
+.app.theme-green
+  .updateotpholder
+  button.MuiButton-root.MuiButton-text.MuiButton-textSuccess.MuiButton-sizeMedium.MuiButton-textSizeMedium.MuiButton-fullWidth.MuiButtonBase-root.btn.btn-Primary {
+  width: auto;
+  margin: 50px !important;
+  padding: 10px;
+  background-color: #0283c7 !important;
+  color: #fff !important;
+}
+.app.theme-green .updateotpbuttonholder {
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+}
+.app.theme-green ::-webkit-scrollbar {
+  width: 10px;
+  height: 8px;
+  background-color: #000; /* or add it to the track */
+}
+.app.theme-green ::-webkit-scrollbar-thumb {
+  background: #fff;
+}
+.app.theme-green .ant-table table {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.app.theme-green .ant-table-thead > tr > th {
+  position: relative;
+  color: #fff !important;
+  font-weight: 500;
+  text-align: left;
+  background: #0283c7 !important;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.3s ease;
+}
+.app.theme-green .ant-select-selection-overflow {
+  position: relative;
+  display: flex;
+  flex: auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+  height: 50px;
+}
+.app.theme-green
+  .ant-select:not(.ant-select-disabled):hover
+  .ant-select-selector {
+  border-color: #0283c7;
+  border-right-width: 1px;
+}
+.app.theme-green
+  .ant-select-focused:not(.ant-select-disabled).ant-select:not(
+    .ant-select-customize-input
+  )
+  .ant-select-selector {
+  border-color: #0283c7;
+  box-shadow: none !important;
+  border-right-width: 1px;
+  outline: 0;
+}
+.app.theme-green .profileContainer h1.browseholder {
+  padding: 10px;
+  background-color: #0283c7;
+  color: #000 !important;
+  font-weight: 600;
+}
+.app.theme-green .profileContainer .ant-list-bordered .ant-list-header {
+  padding-right: 24px;
+  padding-left: 24px;
+  background-color: #0283c7;
+}
+.app.theme-green .ant-list.ant-list-split.ant-list-bordered::-webkit-scrollbar {
+  width: 5px;
+  height: 8px;
+  background-color: #000; /* or add it to the track */
+}
+.app.theme-green
+  .ant-list.ant-list-split.ant-list-bordered:-webkit-scrollbar-thumb {
+  background: #fff;
+}
+.app.theme-green div#root ::-webkit-scrollbar {
+  width: 5px;
+  height: 8px;
+  background-color: #000; /* or add it to the track */
+}
+.app.theme-green div#root :-webkit-scrollbar-thumb {
+  background: #fff;
+}
+.app.theme-green .ant-modal-body {
+  padding: 24px;
+  font-size: 14px;
+  line-height: 1.5715;
+  word-wrap: break-word;
+  display: grid;
+}
+.app.theme-green .Textboxmodalholder {
+  margin: 12px;
+}
+.app.theme-green .ant-modal-header {
+  padding: 16px 24px;
+  color: #fff !important;
+  background: #0283c7;
+  border-bottom: 1px solid #f0f0f0;
+  border-radius: 2px 2px 0 0;
+}
+.app.theme-green .ant-modal-title {
+  margin: 0;
+  color: #000 !important;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 22px;
+  word-wrap: break-word;
+  background-color: #000 !important;
+}
+.app.theme-green .ant-modal-close-x {
+  color: #fff !important;
+}
+.app.theme-green .viewroleassignmgmt .MuiTextField-root {
+  margin: 8px;
+  width: 100% !important;
+}
+.app.theme-green
+  .profileContainer
+  .ant-upload.ant-upload-select.ant-upload-select-picture {
+  width: 100%;
+}
+.app.theme-green .uploadfile {
+  width: 48% !important;
+  display: inline-block;
+  padding-left: 10px !important;
+}
+.app.theme-green .profileContainer .profilepagephoto {
+  width: 128px !important;
+  height: 128px;
+  margin: 0 auto !important;
+}
+.app.theme-green .profileContainer .ant-card-head {
+  background-color: #0283c7 !important;
+  color: #000 !important;
+}
+.app.theme-green .profilededitforminviewprofile .MuiTextField-root {
+  margin: 8px;
+  width: 100% !important;
+}
+.app.theme-green .profilepagephoto {
+  width: 37px;
+  height: 35px;
+}
+.app.theme-green .editprofilebutton {
+  width: 100% !important;
+}
+.app.theme-green .chartholdermain {
+  display: flex;
+}
+.app.theme-green .changeforgpascontainer {
+  width: 56%;
+  margin: 0 auto;
+  margin-top: 50px !important;
+  text-align: right;
+}
+.app.theme-green .changeforgpascontainer .MuiTypography-root.MuiTypography-h5 {
+  text-align: center;
+  font-size: 20px !important;
+}
+.app.theme-green .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.forgpasformcon {
+  display: inline-block;
+  padding: 42px;
+  width: 100% !important;
+}
+.app.theme-green
+  .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.buttonchangepassword.css-1idn90j-MuiGrid-root {
+  width: 80%;
+  margin-left: 10%;
+  padding-top: 0px;
+  margin-right: 50px;
+  padding-bottom: 20px;
+}
+.app.theme-green .changeforgpascontainer .tss-1low6pp-root .MuiTextField-root {
+  margin: 8px;
+  width: 100% !important;
+}
+.app.theme-green
+  header.MuiPaper-root.MuiPaper-elevation.MuiPaper-elevation4.MuiAppBar-root.MuiAppBar-colorsuccess.MuiAppBar-positionAbsolute {
+  background-color: #fff !important;
+}
+.app.theme-green .ant-upload.ant-upload-select.ant-upload-select-text {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.app.theme-green .delete-container {
+  margin-left: 20px;
+  margin-bottom: 10px;
+  display: flex;
+}
+.app.theme-green
+  .delete-container
+  button.MuiButton-root.MuiButton-contained.MuiButton-containedError.MuiButton-sizeMedium.MuiButton-containedSizeMedium {
+  margin-left: 10px !important;
+}
+.app.theme-green .Mui-disabled {
+  opacity: 1;
+  -webkit-text-fill-color: rgb(0, 0, 0) !important;
+}
+.app.theme-green .forgpascontainermain {
+  width: 40%;
+  margin: 0 auto;
+  margin-top: 100px;
+  background-color: #f4f4f4 !important;
+}
+.app.theme-green
+  .forgpascontainermain
+  .MuiTypography-root.MuiTypography-h5.MuiTypography-gutterBottom.css-h93ljk-MuiTypography-root {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+.app.theme-green .forgpascontainermain .buttonholderform button:not(:disabled),
+.app.theme-green [type='submit']:not(:disabled) {
+  margin: 0px !important;
+  background-color: #0283c7 !important;
+  color: #fff !important;
+}
+.app.theme-green
+  .forgpascontainermain
+  .MuiAvatar-root.MuiAvatar-circular.bongalogofpas {
+  width: 32% !important;
+}
+.app.theme-green .ant-select.ant-select-multiple.ant-select-show-search {
+  width: 100% !important;
+}
+.app.theme-green .recharts-wrapper {
+  width: 100% !important;
+  height: auto !important;
+}
+.app.theme-green svg.recharts-surface {
+  width: 100% !important;
+}
+.app.theme-green .recharts-legend-wrapper {
+  width: 100% !important;
+}
+.app.theme-green
+  .changeforgpascontainer
+  button.MuiButton-root.MuiButton-contained.MuiButton-containedsuccess.MuiButton-sizeMedium.MuiButton-containedSizeMedium.MuiButtonBase-root {
+  margin: 10px !important;
+  text-align: right;
+}
+.app.theme-green .MuiList-root-MuiMenu-list {
+  max-height: 200px !important;
+}
+.app.theme-green .ant-transfer-list-with-pagination {
+  width: 50% !important;
+  height: auto;
+}
+.app.theme-green .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-6.chartholder {
+  margin-top: 20px;
+}
+.app.theme-green .ant-table-container {
+  border-top-left-radius: 2px;
+  border-top-right-radius: 2px;
+  overflow-x: scroll !important;
+}
+.app.theme-green .bodyholder {
+  min-height: 800px;
+}
+.app.theme-green .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.forgpasformcon {
+  display: inline-block;
+  padding: 42px;
+  width: 100% !important;
+}
+.app.theme-green
+  .MuiGrid-root.MuiGrid-container.MuiGrid-spacing-xs-2.forgpasformcon.css-mhc70k-MuiGrid-root {
+  width: 80%;
+  margin-left: 9%;
+}
+.app.theme-green
+  .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation1.MuiMenu-paper.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.MuiPopover-paper
+  p {
+  font-size: 12px;
+}
+.app.theme-green .MuiGrid-item {
+  margin-bottom: 20px;
+}
+.app.theme-green
+  .MuiGrid-root.MuiGrid-item.MuiGrid-grid-xs-12.MuiGrid-grid-sm-6.MuiGrid-grid-md-4.MuiGrid-grid-lg-3 {
+  max-width: 19%;
+  margin-left: 10px;
+}
+.app.theme-green .MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular {
+  background-color: #ffffff !important;
+}
+.app.theme-green
+  .MuiDrawer-root.MuiDrawer-docked.css-y4zmqb-MuiDrawer-docked
+  .MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular
+  h1.MuiTypography-root.MuiTypography-h6.MuiTypography-noWrap.css-uh02xs-MuiTypography-root {
+  text-align: center !important;
+}
+.app.theme-green article.ant-typography.dashbaordlistfont {
+  font-size: 10px !important;
+}
+.app.theme-green .ant-form-item {
+  width: 50% !important;
+  display: inline-flex !important;
+  padding: 10px !important;
+  margin: 0px;
+}
+.app.theme-green .ant-col.ant-form-item-label {
+  width: 50% !important;
+  text-align: left;
+}
+@page {
+  .app.theme-green {
+    size: auto;
+    margin: 20mm 0 10mm 0;
+  }
+}
+.app.theme-green .video-react.video-react-fluid,
+.app.theme-green .video-react.video-react-16-9,
+.app.theme-green .video-react.video-react-4-3 {
+  width: 100% !important;
+}
+.app.theme-green .aboutHodlerv iframe#widget2 {
+  width: 100% !important;
+  height: 100% !important;
+}
+.app.theme-green .annoucmentreadmore {
+  font-size: 9px;
+  margin: 5px;
+} /*# sourceMappingURL=style.css.map */

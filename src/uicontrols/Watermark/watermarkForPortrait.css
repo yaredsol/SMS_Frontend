@@ -1,0 +1,28 @@
+.watermarkForPortrait {
+    display: none;
+}
+@media print {
+    .printable-area {
+        position: relative;
+    }
+
+    .printable-area .watermarkForPortrait {
+        display: block;
+        position: fixed;
+        top: 45%;
+        left: 15rem;
+        transform: translate(-50%, -50%);
+        font-size: 3rem !important;
+        z-index: 100;
+        opacity: 0.5;
+        /* margin-Top: 25rem;
+        margin-left: 5rem; */
+    }
+    .watermarkForPortrait img {
+        opacity: 0.5;
+        margin: 50rem;
+        /* margin-left: 25rem;
+        margin-Top: 60rem; */
+    }
+    
+}

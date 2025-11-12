@@ -1,0 +1,121 @@
+.slider-with-text{
+    padding: 20px;
+}
+.contentStyle {
+    margin: 0;
+    height: 400px;
+    width: 100%;
+    /* Allows full-width content */
+    max-width: 1200px;
+    /* Optional: Set a maximum width */
+    color: #fff;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.verticalText{
+animation: slideIn 0.5s ease forwards;
+}
+.cardStyle {
+    position: relative;
+    margin-top: -20rem;
+    left: 50%;
+    width: 50%;
+    background-color: rgba(0, 100, 0, 0.8);
+    padding: 20px;
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.header1{
+    border-bottom: 2px solid #ffff;
+    padding: 15px;
+}
+.content1{
+    padding: 5px;
+    border-left: 10px solid #ffff;
+}
+.sidebar-content1{
+    width: 50%;
+    border-radius:8px;
+    text-align: justify;
+}
+.sidebar-content1 img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+.header {
+    border-bottom: 2px solid #ffff;
+    padding: 15px;
+}
+
+.content {
+    padding: 5px;
+    border-left: 10px solid #ffff;
+}
+
+.sidebar-content {
+    width: 50%;
+    border-radius: 8px;
+    text-align: justify;
+}
+
+.sidebar-content img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+.sidebar-news-card {
+    width: 25%;
+    border-radius: 8px;
+    text-align: justify;
+}
+
+.sidebar-news-title {
+   text-align: justify; 
+    height: auto;
+    max-width: 800px;
+}
+
+.pdf-container {
+    position: relative;
+    margin-bottom: 10px;
+    width: 100%;
+    height: 200px;
+}
+
+.eye-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    /* Adjust icon size if needed */
+    color: transparent;
+    transition: color 0.3s ease-in-out;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.pdf-container:hover .eye-icon {
+    color: #070707;
+}
+
+.pdf-iframe {
+    border: 1px solid #ddd;
+}

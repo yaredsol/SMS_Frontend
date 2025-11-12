@@ -1,0 +1,26 @@
+.watermarkList {
+    display: none;
+}
+
+@media print {
+    .printable-area {
+        position: relative;
+    }
+
+    .printable-area .watermarkList {
+        display: block;
+        position: fixed !important;
+        top: 50%;
+        left: 50%;
+        opacity: 0.1;
+        transform: translate(-50%, -50%);
+        font-size: 3rem !important;
+        z-index: 1000;
+    }
+
+   
+    .watermarkList img {
+        filter: opacity(25%);
+    }
+  
+}

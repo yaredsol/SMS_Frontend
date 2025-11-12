@@ -1,0 +1,111 @@
+.grn-container {
+    width: 100%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    border: 1px solid black;
+}
+
+.grn-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.grn-table td {
+    border: 1px solid black;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Logo Section */
+.logo-section {
+    width: 20%;
+    height: 20%;
+    background-color: #e5f4fb;
+}
+
+.logo-image {
+    width: 70px;
+    /* Adjust size to fit */
+    height: auto;
+}
+
+/* Company Name */
+.company-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Form Number */
+.form-no {
+    text-align: right;
+    font-size: 12px;
+}
+
+/* GRN Title */
+.grn-title {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Amharic Title */
+.amharic-title {
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Noto Serif Ethiopic", Arial, sans-serif;
+    /* Ensure Amharic font support */
+}
+
+
+/* General table styles */
+.table-container {
+    margin: 0 auto;
+}
+.bottom-table {
+    width: 45%;
+    margin-left: 30.8rem;
+    border-collapse: collapse;
+}
+
+.bottom-table td {
+    border: 1px solid black;
+    text-align: right;
+    vertical-align: middle;
+}
+/* .bottom-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 16px;
+}
+
+.bottom-table td {
+    border: 1px solid #ddd;
+} */
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .bottom-table td {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .bottom-table td {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+
+    .bottom-table td[colspan="3"] {
+        display: block;
+        /* Break rows into individual cells */
+        width: 100%;
+    }
+
+    .bottom-table tr {
+        display: block;
+        /* Each row as a block for stacking */
+        margin-bottom: 10px;
+    }
+}

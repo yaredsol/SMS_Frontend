@@ -1,0 +1,76 @@
+:root {
+  --sideFontSize: 12px;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+.theme-options {
+  width: auto;
+  position: fixed;
+  z-index: 1;
+  right: 0;
+  overflow-x: hidden;
+  margin-top: 306px;
+  background-color: #f4f4f4;
+
+  div {
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    margin: 2px 10px;
+    border: 1px solid #fff;
+    display: inline-block;
+    opacity: 0.5;
+
+    &.active {
+      opacity: 1;
+    }
+  }
+
+  #theme-green {
+    background-color: #0283c7;
+    display: block;
+    margin-top: 5px;
+  }
+}
+
+.app.theme-green {
+  $servicebacground: #0283c7;
+  $loginservciceheaderfont: #fff;
+  $loginservicefont: #fff;
+  $textboxcolor: #0283c7;
+  $profileheader: #0283c7;
+  $profileheadertext: #000;
+  $insideappheader: #000;
+  $drawerbackground: #0283c7;
+  $drawerfontcolor: #fff;
+  $modalheadercolor: #0283c7;
+  $modalheaderfontcolor: #fff !important;
+  $modalheaderfontcolorinside: #000 !important;
+  $drawericoncolor: #fff;
+  $responsiverbuttoncolor: #0283c7;
+  $drawerappbaronresponsive: #fff;
+  $drawerbackgroundonmobile: #fff;
+  $drawerbackgroundonmobilecolor: #0283c7;
+  $viewpagedescriptionheadercolor: #0283c7;
+  $brudcrumpiconpath: #0283c7;
+  $muifonticon: #0283c7;
+  $filterbyboxcolor: #0283c7 !important;
+  $appicon: #000 !important;
+  $insidericonsofappcontainer: #0283c7 !important;
+  $updateotpbutoncolor: #0283c7 !important;
+  $tableheaderfontcolor: #fff !important;
+  $tableheadercolor: #0283c7 !important;
+  $antcardheadercolorforprofile: #0283c7 !important;
+  $antcardheaderfontcolorforprofile: #000 !important;
+  $topBarColor: #fff;
+  $menuIconColor: #fff;
+  $bongaUniversityColor: #fff;
+  $sideBarMenuColor: #fff;
+  $simsontopcolor: #000;
+  @import './frontpage';
+  @import './mobile';
+  @import './app';
+}

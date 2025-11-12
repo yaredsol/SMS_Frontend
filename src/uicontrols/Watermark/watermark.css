@@ -1,0 +1,41 @@
+.watermark {
+    display: none;
+}
+
+.watermarkCertificate {
+    display: none;
+}
+@media print {
+    .printable-area {
+        position: relative;
+    }
+
+    .printable-area .watermark {
+        display: block;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 3rem !important;
+        z-index: 100;
+    }
+
+    .watermark img {
+        /* margin: 30rem; */
+        opacity: 100%;
+    }
+
+        .printable-area .watermarkCertificate {
+            display: block;
+            position: fixed;
+            top:60%;
+            left: 48%;
+            transform: translate(-50%, -50%);
+            font-size: 1rem !important;
+            z-index: 100;
+        }
+    
+        .watermarkCertificate img {
+            opacity: 1;
+        }
+}

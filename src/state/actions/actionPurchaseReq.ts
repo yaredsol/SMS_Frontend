@@ -1,0 +1,82 @@
+import { PURCHASEREQ_ACTION_TYPES } from '../actiontypes'
+
+export interface PURCHASEREQ_STATE {
+  loading?: boolean
+  purchasereqstate: PURCHASEREQ[]
+  purchasereqnamestate: PURCHASEREQ[]
+  purchasereqliststate: PURCHASEREQ[]
+  purchasereqlistnamestate: PURCHASEREQ[]
+}
+
+export interface PURCHASEREQ {
+  id: number
+  name: string
+}
+
+interface CREATE_PURCHASEREQ_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.CREATE_PURCHASEREQ
+  payload: PURCHASEREQ_STATE[]
+}
+
+interface UPDATE_PURCHASEREQ_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.UPDATE_PURCHASEREQ
+  payload: PURCHASEREQ_STATE[]
+}
+
+interface DELETE_PURCHASEREQ_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.DELETE_PURCHASEREQ
+  payload?: PURCHASEREQ_STATE[]
+}
+
+interface FETCH_ALL_PURCHASEREQ_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.FETCH_ALL_PURCHASEREQ
+  payload: PURCHASEREQ_STATE[]
+}
+interface FETCH_PURCHASEREQ_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.FETCH_PURCHASEREQ
+  payload: PURCHASEREQ_STATE[]
+}
+
+
+
+// Action for creating a new PURCHASEREQLIST.
+interface CREATE_PURCHASEREQLIST_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.CREATE_PURCHASEREQLIST // Action type for creating an PURCHASEREQLIST.
+  payload: PURCHASEREQ_STATE[] // Payload containing the state array for PURCHASEREQLISTs.
+}
+
+// Action for updating an existing PURCHASEREQLIST.
+interface UPDATE_PURCHASEREQLIST_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.UPDATE_PURCHASEREQLIST // Action type for updating an PURCHASEREQLIST.
+  payload: PURCHASEREQ_STATE[] // Payload containing the updated state array for PURCHASEREQLISTs.
+}
+
+// Action for deleting an PURCHASEREQLIST.
+interface DELETE_PURCHASEREQLIST_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.DELETE_PURCHASEREQLIST // Action type for deleting an PURCHASEREQLIST.
+  payload?: PURCHASEREQ_STATE[] // Optional payload for state changes.
+}
+
+// Action for fetching all PURCHASEREQLISTs.
+interface FETCH_ALL_PURCHASEREQLIST_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.FETCH_ALL_PURCHASEREQLIST // Action type for fetching all PURCHASEREQLISTs.
+  payload: PURCHASEREQ_STATE[] // Payload containing the fetched state array for PURCHASEREQLISTs.
+}
+
+// Action for fetching a single PURCHASEREQLIST.
+interface FETCH_PURCHASEREQLIST_ACTION {
+  type: PURCHASEREQ_ACTION_TYPES.FETCH_PURCHASEREQLIST // Action type for fetching a single PURCHASEREQLIST.
+  payload: PURCHASEREQ_STATE[] // Payload containing the fetched PURCHASEREQLIST state.
+}
+
+export type ACTION_PURCHASEREQ =
+  | CREATE_PURCHASEREQ_ACTION
+  | UPDATE_PURCHASEREQ_ACTION
+  | DELETE_PURCHASEREQ_ACTION
+  | FETCH_ALL_PURCHASEREQ_ACTION
+  | FETCH_PURCHASEREQ_ACTION
+  |CREATE_PURCHASEREQLIST_ACTION
+  | UPDATE_PURCHASEREQLIST_ACTION
+  | DELETE_PURCHASEREQLIST_ACTION
+  | FETCH_ALL_PURCHASEREQLIST_ACTION
+  | FETCH_PURCHASEREQLIST_ACTION

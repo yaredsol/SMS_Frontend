@@ -1,0 +1,108 @@
+.bin-card-container {
+  width: 800px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  /* Reduce font size */
+  border: 2px solid gray;
+}
+
+.bin-card-table {
+  width: 100%;
+  border-collapse: collapse;
+  /* Remove extra spacing between cells */
+}
+
+.bin-card-table td {
+  border: 1px solid gray;
+  padding: 5px;
+  /* Reduce padding for smaller height */
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Logo Section */
+.logo-section {
+  width: 20%;
+  background-color: #e5f4fb;
+}
+
+.logo {
+  display: inline-block;
+  text-align: center;
+  padding: 2px;
+  /* Minimize padding */
+}
+
+.KDH {
+  font-size: 14px;
+  /* Smaller font */
+  font-weight: bold;
+  color: #0099cc;
+}
+
+.engineering {
+  font-size: 10px;
+  /* Smaller font */
+  color: #666;
+}
+
+/* Company Section */
+.company-section {
+  width: 60%;
+  text-align: center;
+}
+
+.company-name {
+  font-size: 14px;
+  /* Smaller font */
+  font-weight: bold;
+}
+
+/* Form Section */
+.form-section {
+  width: 20%;
+  text-align: left;
+  font-size: 12px;
+  /* Smaller font */
+}
+
+.form-label {
+  font-weight: bold;
+}
+
+/* Title Section */
+.title-section {
+  font-weight: bold;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* BIN CARD Section */
+.bin-title {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Issue and Page Section */
+.issue-page-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.issue-page {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.issue-page div {
+  text-align: center;
+}
+
+.issue-page span {
+  font-weight: bold;
+  font-size: 12px;
+  /* Reduce font size */
+}
