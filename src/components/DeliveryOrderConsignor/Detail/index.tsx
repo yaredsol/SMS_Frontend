@@ -237,6 +237,7 @@ const DetailDO = ({ ...props }) => {
               fileList.forEach((file: any) => {
                 formData.append('deliverFileAttachement', file)
               })
+              debugger
               formData.append('status', values.status)
               if (values.checkedById == null) {
                 formData.append(
@@ -271,7 +272,7 @@ const DetailDO = ({ ...props }) => {
 
   const dataSource: any[] = props.deliveryorderitemstate
   useEffect(() => {
-    props.fetchAllPerformaAccessory(onFetchAllSuccess, onFetchAllError)
+    props.fetchAllPerformasAccesory(onFetchAllSuccess, onFetchAllError)
   }, [])
   const dataSource2: any[] = props.performaaccessorystate
   // Merge accessory items into performa items
